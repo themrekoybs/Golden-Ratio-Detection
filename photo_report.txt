@@ -1,0 +1,17 @@
+==================================================================
+   GOLDEN RATIO FACE ANALYSIS          (phi = 1.618)
+==================================================================
+ Photo : photo.jpg
+
+ RATIO                                       VALUE    SCORE
+------------------------------------------------------------------
+ Face length / Face width                    1.248    77.1%  ########..
+ Mouth width / Nose width                    1.258    77.7%  ########..
+ Interpupillary distance / Nose width        1.432    88.5%  #########.
+ Nose tip-Chin / Lips-Chin                   1.552    95.9%  ##########
+ Nose tip-Chin / Pupil-Nose tip              1.681    96.3%  ##########
+------------------------------------------------------------------
+ OVERALL SCORE: 87.1%  ->  High match with the golden ratio.
+==================================================================
+ Note: the golden ratio is not a scientific measure of beauty;
+       this score is only a geometric comparison.
